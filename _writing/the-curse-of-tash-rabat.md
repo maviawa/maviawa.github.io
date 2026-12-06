@@ -1,7 +1,7 @@
 ---
 title: The Curse of Tash Rabat
 date: 2026-10-31
-thumb: /assets/images/IMG_9337.JPG
+thumb: /assets/images/IMG_9337-card.jpg
 excerpt: The story I’m about to tell is about a place, a curse, a kid, and one night in the mountains that none of us has ever managed to explain.
 ---
 
