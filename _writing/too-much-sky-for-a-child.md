@@ -62,7 +62,7 @@ From some classrooms I could see trees, from others the schoolyard, or the rugby
 
 I did not come back defiant. I came back unconvinced. And slightly bored.
 
-People must have asked me how it was. Alors, c’était comment ? Motel breakfasts, our songs in the car, sagebrush, American sodas, the stamps from every visitor centre, the Grand Canyon, my brother’s shoe somewhere in all that snow, the Rabbit and the Bear. But I must have said bien. Good.
+People must have asked me how it was. *Alors, c’était comment ?* Motel breakfasts, our songs in the car, sagebrush, American sodas, the stamps from every visitor centre, the Grand Canyon, my brother’s shoe somewhere in all that snow, the Rabbit and the Bear. But I must have said *bien*. Good.
 
 The things which had seemed so important before we left had not disappeared. They had simply lost some of their weight. It was difficult to feel trapped in a world that large.
 
