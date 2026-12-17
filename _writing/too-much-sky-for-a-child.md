@@ -3,55 +3,67 @@ title: Too Much Sky for a Child
 subtitle: Diesel. Sagebrush. Snowmelt.
 date: 2026-10-28
 thumb: /assets/images/IMG_8166.JPG
-excerpt: I was thirteen and road-tripping across the American West, absent from school and all its silent choreography
+excerpt: The sky in the American West was so enormous that it took some getting used to.
 ---
 
-I was thirteen and road-tripping across the American West, absent from school and all its silent choreography — its invisible lines, its measuring of minutes, its insistence that life be folded into something neat and quantifiable. Other mothers signed permission slips. Mine took us out for four months and halfway around the world. America, New Zealand, Australia, Japan. Instead of classrooms, we had half-lit airports, bags at our feet, and the strange intimacy of being nowhere near home.
+The sky in the American West was so enormous that it took some getting used to.
 
-Somewhere across the ocean, children my age were moving from room to room like pieces on a board, told when to speak, how to sit, what to imagine. School never crushed me. It just made me smaller, a little at a time, and taught me to call that being realistic. Dreams were meant to be proportionate to probability. Keep at that long enough and you end up with a life lived adjacent to itself.
+The earth lay open, austere. Fences swallowed by drift. Telegraph poles thinning into nothing. Wind crossed the plains, reshaping snow and dust without distinction. And above it all, the sky yawned like a cold eye.
 
-We drove west into open country, the land stripped bare by winter. What remained was bone and clarity.
+Somewhere across the ocean, my classmates were moving from room to room like pieces on a board, told when to speak, how to sit, what to imagine. I was being driven west into open country, the land stripped to bone by winter.
+
+My mother did all the driving. We didn’t even own a car at home.
 
 ![](/assets/images/IMG_8162.JPG)
 
-Fences swallowed by drift. Telegraph poles thinning into nothing. Cattle standing against the white like punctuation, still as stones and unreadable. And above it all, the sky yawned like a cold eye.
+I spent much of the time in the rear seat, forehead pressed to cold glass, tracing the country unspooling in horizontal bands. The land kept changing its face. Desert gave way to pine, pine to frozen river, river to red rock that seemed to burn even under cloud. Distances took hours. The petrol stations were far apart. Mountains that appeared close enough to touch remained on the horizon for most of the afternoon. There were stretches of road where we saw no other cars, only the occasional truck, a fence, a dead animal, a wooden sign bleached by the sun.
 
-The country kept changing its face. Desert gave way to pine, pine to frozen river, river to red rock that seemed to burn even under cloud. Snow lay blue in the shadows of the mountains. Towns came up out of the dusk — a petrol station humming, a diner light flickering, a church steeple alone against the dark — and then they were gone, like they had only dreamt themselves up.
+Occasionally a farmhouse appeared in the distance, looking so isolated that I wondered what it would be like to live there. Who lived inside? What did they do when it snowed for days? Did they ever get bored of looking at all that sky?
 
-My mother did all the driving. At home we didn’t even own a car. Out here she drove for weeks, across half a continent, Joan Baez and the Eagles on the stereo and two children in the back. In Durango, she somehow ended up driving on the left side of the road. It became the running joke of the trip.
+Towns eventually came up out of the dusk — a petrol station humming, a diner light flickering, a church steeple alone against the dark — and then they were gone, like they had only dreamt themselves up.
 
-We lived from motel to motel. Long corridors, thin walls, rooms stuck somewhere between 1955 and 1975, a little soulless, a little creepy. The carpets had seen better decades. Big American cars idled under fluorescent light, and all night the ice machines chewed away. In the mornings we ate oatmeal out of paper bowls, packed the car and left. Diesel. Sagebrush. Snowmelt. Cold air pulled through a half-open window.
+We moved from motel to motel. Long corridors, carpets that had seen better decades, lamps casting a yellowish light, Bibles in drawers, dark wooden furniture and paintings of landscapes that looked nothing like the landscapes outside. The rooms were suspended somewhere between 1955 and 1975. The air smelled of detergent and stale warmth. At the end of the corridors, ice machines chewed through the night. Outside, big American cars idled under fluorescent light.
 
-At deserted visitor centres, lonesome rangers shuffled maps behind counters. Stuffed bighorn sheep and elk and mountain lions stared out with glass eyes, dead and labelled. Outside, the parking lots were empty, and the real thing was waiting beyond them.
+I developed a particular affection for these places, although perhaps affection is too generous a word. They seemed to have been borrowed from one of the too many films I have seen.
 
-We walked till the cold got into our boots. We climbed whatever could be climbed, balanced along fallen trees, crossed bridges that were barely more than planks. The ground was frozen in places and loose in others, and there was always a path going round a bend, and we always followed it. We came back with numb fingers and pockets full of things that would mean nothing to anyone else.
+In the mornings we ate oatmeal out of paper bowls, packed the car and left.
 
-Once, my brother lost a shoe in a huge pile of snow. I laughed through the whole search. He stood there in one wet sock and didn’t laugh at all. All that snow, all that country, and the three of us on our knees digging for one shoe.
+Diesel. Sagebrush. Snowmelt. Cold air pulled through a half-open window.
 
-We walked under trees that had outlived most of what we learned in history lessons, stood beside rock that looked carved by hand, came to the edges of canyons so deep the river at the bottom made no sound. Standing there, wind pushing at my ribs, I felt small. But small is not the same as less. I could see my breath, feel my pulse knocking in my throat. And for a while I belonged more to that vastness than to any classroom across any ocean.
+At deserted visitor centres, lonesome rangers shuffled maps behind counters. Stuffed bighorn sheep, elk and mountain lions stared out with glass eyes, dead and labelled. Outside, the parking lots were empty, and the real thing was waiting beyond them.
 
-The land did not comfort me. It didn’t know I was there. And somehow that was the steadiest thing I had ever felt.
+We walked till the cold got into our boots. We climbed whatever could be climbed, balanced along fallen trees, crossed bridges that were barely more than planks. The ground was frozen in places and loose in others. There was always a path going round a bend, and we always followed it. We came back with numb fingers and pockets full of things that would mean nothing to anyone else.
 
-In Monument Valley, a Diné man led us out on horseback, his two dogs trotting at the horses’ heels. He called the valley Tsé Biiʼ Ndzisgaii. A textbook would call the shapes rising around us buttes and mesas. He spoke of ancient spirits and deities. I don’t remember everything he told us. But I remember feeling that there was more than one way to understand the world.
+Once, my brother lost a shoe in an enormous pile of snow. I laughed throughout the search, which he found considerably less amusing.
+
+There were trees out there, weather-beaten and silver, their trunks bent in the same direction, and still they stood, holding snow in their arms. We walked until the earth split open in front of us and there was a river at the bottom of it, so far down it made no sound.
+
+Standing there, wind pushing at my ribs, I felt small. I could see my breath, feel my pulse knocking in my throat. And for a while I belonged more to that vastness than to any classroom.
+
+The land did not comfort me. It made no difference to it that I was there. And somehow that was the steadiest thing I had ever felt.
 
 ![](/assets/images/IMG_8166.JPG)
 
-Time loosened its grip. The days ran into one another the way creeks run into rivers, without asking. There was always somewhere to go and nowhere we had to be. The land changed outside the window. For once the future could wait, and it did, and nothing bad came of it.
+In Monument Valley, a Diné man led us out on horseback, his two dogs trotting at the horses’ heels. There was dust in the air. The leather creaked. He called the valley Tsé Biiʼ Ndzisgaii. I remember that it had a sound, but I could not give it back to you now.
 
-When the trip ended, months later, and I went back to school, nothing had changed. Bells rang. Lessons resumed. But I could no longer believe the classroom was the primary arena of my becoming. I had seen a horizon that made ceilings look provisional.
+In school, I would have learned to call the enormous formations buttes and mesas. He pointed and told us that one was the Bear and the other the Rabbit.
+
+He told us other things, and I have lost nearly all of them. We had come with our cameras, for a few hours, and soon we would leave. But the valley had its own names, its own stories, its own dead, a whole world of its own. It was his to know. I was a child passing through.
+
+But I kept the Bear. I kept the Rabbit.
+
+After a while I quit knowing what day it was. Nobody out there needed it to be Tuesday. My mother would pull the car over for no better reason than the light had done something to a rock, and we’d sit there, engine ticking, heater breathing on our knees, until she’d taken her photograph.
+
+![](/assets/images/IMG_8163.JPG)
+
+When the trip ended, months later, I went back to school, and nothing had changed. There was history and maths and French, physics and German.
+
+From some classrooms I could see trees, from others the schoolyard, or the rugby field behind the school. I looked at that field a great deal. It was a perfectly good field. But the sky above it was so small that it took some getting used to.
 
 I did not come back defiant. I came back unconvinced. And slightly bored.
 
-It became clear that no one was really watching. Most of what governs us is built from agreement and repetition. Bells ring because we agree they matter. Timetables hold because we comply with them. We inherit a set of arrangements and mistake their authority for something universal. The world is not keeping score.
+People must have asked me how it was. Alors, c’était comment ? Motel breakfasts, our songs in the car, sagebrush, American sodas, the stamps from every visitor centre, the Grand Canyon, my brother’s shoe somewhere in all that snow, the Rabbit and the Bear. But I must have said bien. Good.
 
-Many lives are not destroyed by catastrophe. They are narrowed by quiet resignation. By the decision to become reasonable too early. The erosion is almost imperceptible, like wind working on sandstone, until the shape of a life is exact, and empty.
-
-But the world is indifferent. Out there, nothing suggested that human intention carried any special weight. Wind takes your footprints before you’ve turned around. The desert doesn’t care if you live up to your potential, and the horizon never applauds. Not even for courage.
-
-That ought to be a cold thing to know. Yet there is a generosity in it so plain it’s almost severe. If the world doesn’t need you to become anything in particular, then it can’t forbid you either. Nothing out there was cheering me on. Nothing out there was stopping me.
+The things which had seemed so important before we left had not disappeared. They had simply lost some of their weight. It was difficult to feel trapped in a world that large.
 
 Only people build fences. And I had seen what the snow does to them.
-
-There is a hard freedom in knowing that.
-
-![](/assets/images/IMG_8163.JPG)
